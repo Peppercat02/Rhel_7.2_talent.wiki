@@ -1,5 +1,5 @@
 1. create a yum repo source name **google-x86_64.repo**
-``
+```
 # vim google-x86_64.repo 
 [google_chrome_64]
 name=Google_chrome_x86_64
