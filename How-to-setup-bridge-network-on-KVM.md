@@ -1,3 +1,20 @@
+The most import experience is to disable Network Manager
+There are two ways:
+1. Stop Network Manager
+```
+# systemctl stop NetworkManager
+```
+2. Add NM_CONTROLLED=no in ifcfg-xxx, for instance:
+```
+DEVICE=br0
+TYPE=Bridge
+IPADDR=192.168.1.1
+NETMASK=255.255.255.0
+ONBOOT=yes
+BOOTPROTO=none
+NM_CONTROLLED=no
+DELAY=0
+```
 
 
 Related URL: http://www.lijyyh.com/2015/12/linux-kvm-set-up-linux-kvm.html
