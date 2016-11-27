@@ -16,7 +16,7 @@ Before installing VirtualBox make sure to install all required packages to run V
 ```
 4. Start to install Virtual
 ```
-# yum install VirtualBox-5.1
+# yum install -y VirtualBox-5.1
 ```
 5. Done!!!
 
