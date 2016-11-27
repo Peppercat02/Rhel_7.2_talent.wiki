@@ -1,5 +1,5 @@
-The most import experience is to disable Network Manager
-There are two ways:
+The most critical issue is to disable Network Manager to stop problems with bridged based networking.
+Therefore, there are two ways to do:
 1. Stop Network Manager
 ```
 # systemctl stop NetworkManager
