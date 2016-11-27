@@ -11,8 +11,8 @@
 3. Install Required Packages
 Before installing VirtualBox make sure to install all required packages to run VirtualBox like kernel-headers, kernel-devels etc. Use following command to install required packages.
 ```
-# yum install gcc make patch  dkms qt libgomp
-# yum install kernel-headers kernel-devel fontforge binutils glibc-headers glibc-devel
+# yum install -y gcc make patch  dkms qt libgomp
+# yum install -y kernel-headers kernel-devel fontforge binutils glibc-headers glibc-devel
 ```
 4. Start to install Virtual
 ```
