@@ -10,7 +10,7 @@
 # yum -y install vdsm
 ```
 
-## Install oVirt User Postal
+## Install oVirt User Portal
 ```
 # rpm -qd ovirt-engine-extension-aaa-ldap
 # yum -y install ovirt-engine-extension-aaa-ldap.noarch
